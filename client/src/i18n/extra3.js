@@ -1,0 +1,45 @@
+// Public pages: landing, login, privacy (EN / TL)
+export const extra3 = {
+  en: {
+    'l.home': 'HOME', 'l.services': 'SERVICES', 'l.contact': 'CONTACT US', 'l.login': 'Login',
+    'l.heroTag': 'Barangay Health Center', 'l.heroTitle': 'Every little one, protected on time.',
+    'l.heroSub': 'Bulilit Care helps parents and barangay health workers keep track of vaccines, growth and check-ups in one caring place.',
+    'l.seeServices': 'See services', 'l.whatWeOffer': 'What we offer', 'l.whatSub': 'Simple tools for healthier little ones.', 'l.learn': 'LEARN MORE',
+    'l.s1': 'Vaccine Schedule', 'l.s1d': 'See what is done, due soon or overdue for your child at a glance.',
+    'l.s2': 'Growth Monitoring', 'l.s2d': 'Track weight and height over time with easy-to-read charts.',
+    'l.s3': 'Appointment Requests', 'l.s3d': 'Ask for a vaccine schedule and get a reply from your health worker.',
+    'l.s4': 'Reminders & News', 'l.s4d': 'Get notified about due vaccines and health center activities.',
+    'l.forParents': 'For Parents', 'l.forParentsD': 'View your child\'s records, request appointments, and print the health card.',
+    'l.forStaff': 'For Health Workers', 'l.forStaffD': 'Manage children, record vaccines, view reports, stock and announcements.',
+    'l.visit': 'Visit your health center', 'l.hours': 'Monday to Friday, 8:00 AM to 5:00 PM', 'l.follow': 'FOLLOW US',
+    'l.privacy': 'PRIVACY POLICY', 'l.terms': 'TERMS OF SERVICE', 'l.faqs': 'FAQS', 'l.rights': 'All rights reserved.',
+    'l.welcome': 'Welcome back!', 'l.tagline': 'Little ones, big care.', 'l.tag2': 'Fast. Safe. Caring.', 'l.remember': 'Remember me', 'l.forgot': 'Forgot password?',
+    'l.forgotMsg': 'Please ask your health worker or the barangay admin to reset your password.', 'l.back': 'Back to Home', 'l.noAcct': 'Don\'t have an account?', 'l.askCenter': 'Ask your health center',
+    'l.or': 'Or', 'l.guest': 'Continue as Guest', 'l.show': 'Show password', 'l.hide': 'Hide password',
+    'l.privTitle': 'Privacy Policy', 'l.p1': 'We only collect what is needed for immunization and growth monitoring: names, birth dates, address, contact number, vaccine and growth records.',
+    'l.p2': 'Your data is protected under the Data Privacy Act of 2012 (RA 10173) and is used only by your barangay health center.',
+    'l.p3': 'Parents can only see their own children\'s records. Health worker access is limited by role, and every change is saved in an activity log.',
+    'l.p4': 'Passwords are stored encrypted. Please do not share your login with anyone.'
+  },
+  tl: {
+    'l.home': 'HOME', 'l.services': 'SERBISYO', 'l.contact': 'MAKIPAG-UGNAYAN', 'l.login': 'Mag-login',
+    'l.heroTag': 'Barangay Health Center', 'l.heroTitle': 'Bawat bulilit, protektado sa tamang oras.',
+    'l.heroSub': 'Tinutulungan ng Bulilit Care ang mga magulang at health worker na bantayan ang bakuna, paglaki at check-up sa iisang lugar.',
+    'l.seeServices': 'Tingnan ang serbisyo', 'l.whatWeOffer': 'Mga Serbisyo Namin', 'l.whatSub': 'Simpleng gamit para sa mas malusog na bulilit.', 'l.learn': 'ALAMIN PA',
+    'l.s1': 'Schedule ng Bakuna', 'l.s1d': 'Makita agad kung ano ang tapos na, malapit na, o lampas na sa petsa.',
+    'l.s2': 'Pagsubaybay sa Paglaki', 'l.s2d': 'Subaybayan ang timbang at taas gamit ang madaling basahing chart.',
+    'l.s3': 'Request ng Appointment', 'l.s3d': 'Humiling ng schedule ng bakuna at makatanggap ng sagot mula sa health worker.',
+    'l.s4': 'Paalala at Balita', 'l.s4d': 'Maabisuhan sa mga bakunang due na at gawain ng health center.',
+    'l.forParents': 'Para sa Magulang', 'l.forParentsD': 'Tingnan ang record ng anak, mag-request ng appointment, at i-print ang health card.',
+    'l.forStaff': 'Para sa Health Worker', 'l.forStaffD': 'Pamahalaan ang mga bata, mag-record ng bakuna, ulat, stock at anunsyo.',
+    'l.visit': 'Bisitahin ang health center', 'l.hours': 'Lunes hanggang Biyernes, 8:00 AM hanggang 5:00 PM', 'l.follow': 'SUNDAN KAMI',
+    'l.privacy': 'PATAKARAN SA PRIVACY', 'l.terms': 'MGA TUNTUNIN', 'l.faqs': 'FAQS', 'l.rights': 'Lahat ng karapatan ay nakalaan.',
+    'l.welcome': 'Maligayang pagbabalik!', 'l.tagline': 'Maliit na bata, malaking alaga.', 'l.tag2': 'Mabilis. Ligtas. Maalaga.', 'l.remember': 'Alalahanin ako', 'l.forgot': 'Nakalimutan ang password?',
+    'l.forgotMsg': 'Magtanong sa health worker o barangay admin para ma-reset ang password mo.', 'l.back': 'Bumalik sa Home', 'l.noAcct': 'Wala pang account?', 'l.askCenter': 'Magtanong sa health center',
+    'l.or': 'O', 'l.guest': 'Magpatuloy bilang Bisita', 'l.show': 'Ipakita ang password', 'l.hide': 'Itago ang password',
+    'l.privTitle': 'Patakaran sa Privacy', 'l.p1': 'Kinokolekta lang namin ang kailangan para sa bakuna at paglaki: pangalan, kaarawan, address, numero, at record ng bakuna at paglaki.',
+    'l.p2': 'Protektado ang data mo ng Data Privacy Act of 2012 (RA 10173) at ang barangay health center mo lang ang gumagamit nito.',
+    'l.p3': 'Ang magulang ay makakakita lang ng record ng sarili niyang anak. May limitasyon ang access ng health worker ayon sa role, at nasa activity log ang bawat pagbabago.',
+    'l.p4': 'Naka-encrypt ang mga password. Huwag ibahagi ang login mo kaninuman.'
+  }
+};

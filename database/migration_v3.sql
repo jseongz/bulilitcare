@@ -1,0 +1,12 @@
+USE bulilitcare_db;
+CREATE TABLE IF NOT EXISTS activity_logs (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NULL,
+  action VARCHAR(40) NOT NULL,
+  entity VARCHAR(60),
+  detail VARCHAR(255),
+  ip VARCHAR(60),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL
+);
+ALTER TABLE users ADD COLUMN terms_accepted_at DATETIME NULL;

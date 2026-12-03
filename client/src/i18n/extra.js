@@ -1,0 +1,47 @@
+// New text (FAQs, Terms, Activity Logs, parent shop-style home). Merged into translations.js
+export const extra = {
+  en: {
+    'x.terms': 'Terms & Conditions', 'x.faqs': 'FAQs', 'x.logs': 'Activity Logs', 'x.search': 'Search vaccines, growth, FAQs...',
+    'x.hi': 'Hi, {name}!', 'x.myKids': 'My Little Ones', 'x.quick': 'Quick Menu', 'x.dueSoon': 'Vaccines For You', 'x.seeAll': 'See all',
+    'x.progress': 'Vaccine Progress', 'x.news': 'From Your Health Center', 'x.needHelp': 'Need help? Message your BHW',
+    'x.voucher': 'NEXT SHOT', 'x.book': 'Visit {center}', 'x.allDone': 'All caught up! 🎉', 'x.home': 'Home', 'x.me': 'Me',
+    'x.logsSub': 'Who did what and when. Admin only.', 'x.logsSearch': 'Search user / detail...', 'x.logsAll': 'All actions',
+    'x.when': 'When', 'x.user': 'User', 'x.action': 'Action', 'x.detail': 'Detail', 'x.prev': 'Previous', 'x.next': 'Next',
+    'x.accept': 'I have read and agree to the Terms & Conditions', 'x.continue': 'Continue', 'x.termsTitle': 'Terms & Conditions',
+    'x.faqTitle': 'Frequently Asked Questions', 'x.faqSub': 'Quick answers for parents and health workers.', 'x.back': 'Back',
+    'x.t1': 'Bulilit Care stores your child\'s name, birth date, vaccine and growth records to help the barangay health center track immunization.',
+    'x.t2': 'Your data is handled according to the Data Privacy Act of 2012 (RA 10173). Only you and authorized health workers can view your child\'s record.',
+    'x.t3': 'Reminders by SMS or in-app are guides only. Always follow the advice of your health worker or doctor.',
+    'x.t4': 'Keep your username and password private. Every action in the system is recorded in an activity log.',
+    'x.t5': 'Growth status uses simplified WHO references and is not a medical diagnosis.',
+    'x.q1': 'How do I know when my child\'s next vaccine is due?', 'x.a1': 'Open Home. The "Next Shot" card shows the vaccine and date. You also get in-app and SMS reminders.',
+    'x.q2': 'My child missed a vaccine. What now?', 'x.a2': 'Do not panic. Visit your health center as soon as you can; most missed doses can be continued without restarting.',
+    'x.q3': 'Can I print my child\'s record?', 'x.a3': 'Yes. Go to Menu > Printable Record, then press Print or save as PDF.',
+    'x.q4': 'What do Underweight and Stunted mean?', 'x.a4': 'Weight or height is lower than expected for the child\'s age based on WHO references. Visit your BHW for a check-up.',
+    'x.q5': 'I forgot my password.', 'x.a5': 'Ask your health worker or the administrator at the health center to reset it.',
+    'x.q6': 'Are the vaccines free?', 'x.a6': 'Routine EPI vaccines are free at government health centers. Ask your BHW about other vaccines.',
+    'x.q7': 'I have more than one child.', 'x.a7': 'Tap a child under "My Little Ones" on Home to switch.'
+  },
+  tl: {
+    'x.terms': 'Mga Tuntunin', 'x.faqs': 'FAQs', 'x.logs': 'Activity Logs', 'x.search': 'Maghanap ng bakuna, paglaki, FAQs...',
+    'x.hi': 'Kumusta, {name}!', 'x.myKids': 'Aking mga Bulilit', 'x.quick': 'Mabilis na Menu', 'x.dueSoon': 'Mga Bakuna Para sa Iyo', 'x.seeAll': 'Lahat',
+    'x.progress': 'Progreso ng Bakuna', 'x.news': 'Mula sa Health Center', 'x.needHelp': 'Kailangan ng tulong? I-message ang BHW',
+    'x.voucher': 'SUSUNOD NA BAKUNA', 'x.book': 'Pumunta sa {center}', 'x.allDone': 'Kumpleto na! 🎉', 'x.home': 'Home', 'x.me': 'Ako',
+    'x.logsSub': 'Sino ang gumawa ng ano at kailan. Admin lang.', 'x.logsSearch': 'Hanapin ang user / detalye...', 'x.logsAll': 'Lahat ng aksyon',
+    'x.when': 'Kailan', 'x.user': 'User', 'x.action': 'Aksyon', 'x.detail': 'Detalye', 'x.prev': 'Nakaraan', 'x.next': 'Susunod',
+    'x.accept': 'Nabasa ko at sumasang-ayon ako sa Mga Tuntunin', 'x.continue': 'Magpatuloy', 'x.termsTitle': 'Mga Tuntunin at Kondisyon',
+    'x.faqTitle': 'Mga Madalas Itanong', 'x.faqSub': 'Mabilis na sagot para sa magulang at health worker.', 'x.back': 'Bumalik',
+    'x.t1': 'Iniimbak ng Bulilit Care ang pangalan, kapanganakan, bakuna at paglaki ng anak mo para matulungan ang barangay health center.',
+    'x.t2': 'Ang data mo ay hinahawakan ayon sa Data Privacy Act of 2012 (RA 10173). Ikaw at ang awtorisadong health worker lang ang makakakita.',
+    'x.t3': 'Ang mga paalala (SMS o sa app) ay gabay lamang. Sundin pa rin ang payo ng health worker o doktor.',
+    'x.t4': 'Ingatan ang username at password. Lahat ng aksyon sa sistema ay naka-record sa activity log.',
+    'x.t5': 'Ang growth status ay base sa simplified WHO reference at hindi medikal na diagnosis.',
+    'x.q1': 'Paano ko malalaman kung kailan ang susunod na bakuna?', 'x.a1': 'Buksan ang Home. Nasa "Susunod na Bakuna" ang pangalan at petsa. May paalala rin sa app at SMS.',
+    'x.q2': 'Hindi nabakunahan ang anak ko sa tamang oras. Ano gagawin?', 'x.a2': 'Huwag mag-panic. Pumunta agad sa health center; kadalasan ay maipagpapatuloy lang ang bakuna.',
+    'x.q3': 'Pwede ko bang i-print ang record ng anak ko?', 'x.a3': 'Oo. Pumunta sa Menu > Printable Record, tapos Print o i-save bilang PDF.',
+    'x.q4': 'Ano ang Underweight at Stunted?', 'x.a4': 'Mas mababa ang timbang o taas kaysa inaasahan sa edad ayon sa WHO. Magpa-check up sa BHW.',
+    'x.q5': 'Nakalimutan ko ang password ko.', 'x.a5': 'Magtanong sa health worker o administrator sa health center para ma-reset.',
+    'x.q6': 'Libre ba ang bakuna?', 'x.a6': 'Libre ang regular na EPI vaccines sa government health center. Itanong sa BHW ang iba pa.',
+    'x.q7': 'Higit sa isa ang anak ko.', 'x.a7': 'I-tap ang bata sa "Aking mga Bulilit" sa Home para lumipat.'
+  }
+};
